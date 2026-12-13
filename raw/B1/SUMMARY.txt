@@ -1,0 +1,10 @@
+label.py diff lines (size param only): 5
+build G 16s kernels=22 gemm_kernel_lines=182677 params_size=0x170 nparams=1
+build O3 5s kernels=2 gemm_kernel_lines=3925 params_size=0x170 nparams=1
+CHECK PASS: Params size equal in -G and -O3 (0x170)
+Params: 1 DWARF struct(s) of PSIZE B, 1 cover all 53 -O3 reads
+gt leaves=50 classes:  12 dim  12 pointer  2 scalar  24 stride 
+fields_read=31/50 offsets_read=53 pad_reads=0 accuracy=25/31=0.81
+majority_baseline=stride 14/31=0.45
+misses: swizzle_log_tile(dim->stride) ptr_(pointer->stride) ptr_(pointer->stride) stride(stride->scalar) stride(stride->scalar) gemm_k_size(dim->stride) 
+in-sample (00_basic_gemm, scout E11): 29/33=0.88, majority 0.48

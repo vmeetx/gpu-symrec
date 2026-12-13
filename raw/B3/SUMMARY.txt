@@ -1,0 +1,7 @@
+build 3s
+run 0s: ok 
+launches captured: total=2 undecoded=0
+## base:gemm: ampere_sgemm_128x64_nn  nparams=1 bytes=176
+  SCORE base:gemm api_verbatim=11/11 missing=[] extra=[] derived_words=3 scanned_words=44
+## base:lt: ampere_sgemm_128x64_nn  nparams=1 bytes=176
+  SCORE base:lt api_verbatim=11/11 missing=[] extra=['D', 'workspace'] derived_words=3 scanned_words=44

@@ -1,0 +1,17 @@
+cuBLAS kernel Params size (B4) = 360 B
+build head C=ColumnMajor 15s Params=0x170 (368 B)
+build head C=RowMajor 14s Params=0x170 (368 B)
+build v3.5.1 C=ColumnMajor 13s Params=0x170 (368 B)
+build v3.5.1 C=RowMajor 11s Params=0x170 (368 B)
+no size match -> score against v3.5.1 368-B layout
+no gap : swap_rule_consistent=20/23  padding_hits=0
+gap@256: swap_rule_consistent=23/23  padding_hits=0   (gap fitted on this data: 1 free parameter)
++0    n                                  problem_size.idx.[0]                                         OK
++4    m                                  problem_size.idx.[1]                                         OK
++56   ldb (as 64-bit)                    params_A.params_.params_.stride_                             OK
++88   lda (as 64-bit)                    params_B.params_.params_.stride_                             OK
++248  alpha                              output_op.alpha                                              OK
++280  B                                  ptr_A                                                        OK
++288  A                                  ptr_B                                                        OK
++296  C                                  ptr_C                                                        OK
++304  C                                  ptr_D                                                        OK

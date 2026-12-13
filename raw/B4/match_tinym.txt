@@ -1,0 +1,24 @@
+## tinym:gemm: ampere_sgemm_32x128_nn  nparams=1 bytes=176
+  p0 off=0 size=176 val=00008005050000000000a00505000000... -> +0:A, +8:B, +24:lda*4 [derived] (as 64-bit), +32:ldb*128 [derived] (as 64-bit), +40:lda*32 [derived] (as 64-bit), +88:lda, +92:ldb, +96:lda-1 [derived], +100:lda-1 [derived], +104:m, +108:n, +112:k (as 64-bit), +168:C
+  SCORE tinym:gemm api_verbatim=8/11 missing=['alpha', 'beta', 'ldc'] extra=[] derived_words=5 scanned_words=44
+## tinym:gemm: _ZN8cublasLt19splitKreduce_kernelILi32ELi16EifffLb0EfffLb1ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT7_PT6_PT3_PKS  nparams=19 bytes=204
+  p0 off=0 size=60 val=000050400000e03f2500000051050000... -> +0:alpha, +4:beta, +8:m, +12:n, +16:lda-1 [derived], +20:ldc, +24:ldc, +28:ldc
+  p1 off=64 size=8 val=0000400805000000 -> UNMATCHED
+  p2 off=72 size=8 val=00ba830505000000 -> +0:C
+  p3 off=80 size=8 val=00ba830505000000 -> +0:C
+  p4 off=88 size=8 val=00ba830505000000 -> +0:C
+  p5 off=96 size=8 val=0ce90a66fc7f0000 -> UNMATCHED
+  p6 off=104 size=8 val=10e90a66fc7f0000 -> UNMATCHED
+  p7 off=112 size=8 val=0000000000000000 -> UNMATCHED
+  p8 off=120 size=8 val=0000000000000000 -> UNMATCHED
+  p9 off=128 size=8 val=0000000000000000 -> UNMATCHED
+  p10 off=136 size=8 val=0000000000000000 -> UNMATCHED
+  p11 off=144 size=8 val=0000000000000000 -> UNMATCHED
+  p12 off=152 size=8 val=0000000000000000 -> UNMATCHED
+  p13 off=160 size=8 val=0000000000000000 -> UNMATCHED
+  p14 off=168 size=8 val=0000000000000000 -> UNMATCHED
+  p15 off=176 size=8 val=0000000000000000 -> UNMATCHED
+  p16 off=184 size=8 val=0000000000000000 -> UNMATCHED
+  p17 off=192 size=8 val=0000000000000000 -> UNMATCHED
+  p18 off=200 size=8 val=0000000000000000 -> UNMATCHED
+  SCORE tinym:gemm api_verbatim=6/11 missing=['A', 'B', 'k', 'lda', 'ldb'] extra=[] derived_words=1 scanned_words=51

@@ -1,0 +1,10 @@
+cutlass 53cf432 nvcc V12.6.85
+build G [-G] 14s 6955360B kernels=20 | Ordinal : 0x0 Offset : 0x0 Size : 0x170 | uniq_c0=7 | .debug_abbrev .debug_frame .debug_info .debug_line .debug_loc .debug_macinfo 
+build O3 [-O3 -lineinfo] 5s 279392B kernels=3 | Ordinal : 0x0 Offset : 0x0 Size : 0x170 | uniq_c0=55 | .debug_frame .debug_line .debug_str 
+G indexed param copy loads (LDC c[0x0][R+0x160]): 2
+Params: 1 DWARF struct(s) of 0x170 B, 1 cover all 53 -O3 reads
+gt leaves=50 classes:  12 dim  12 pointer  2 scalar  24 stride 
+fields_read=33/50 offsets_read=57 pad_reads=0 accuracy=29/33=0.88
+majority_baseline=stride 16/33=0.48
+misses: swizzle_log_tile(dim->stride) ptr_(pointer->stride) ptr_(pointer->stride) gemm_k_size(dim->stride) 
+2c CHECK PASS: every -O3 params read lands on a DWARF field

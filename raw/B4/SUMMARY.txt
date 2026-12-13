@@ -1,0 +1,22 @@
+[base] 0s launches=2 undecoded=0
+   K base:gemm: ampere_sgemm_128x64_nn  nparams=1 bytes=176
+   K base:lt: ampere_sgemm_128x64_nn  nparams=1 bytes=176
+   S base:gemm api_verbatim=11/11 missing=[] extra=[] derived_words=3 scanned_words=44
+   S base:lt api_verbatim=11/11 missing=[] extra=['D', 'workspace'] derived_words=3 scanned_words=44
+[tinym] 1s launches=2 undecoded=0
+   K tinym:gemm: ampere_sgemm_32x128_nn  nparams=1 bytes=176
+   K tinym:gemm: _ZN8cublasLt19splitKreduce_kernelILi32ELi16EifffLb0EfffLb1ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT7_PT6_PT3_PKS  nparams=19 
+   S tinym:gemm api_verbatim=8/11 missing=['alpha', 'beta', 'ldc'] extra=[] derived_words=5 scanned_words=44
+   S tinym:gemm api_verbatim=6/11 missing=['A', 'B', 'k', 'lda', 'ldb'] extra=[] derived_words=1 scanned_words=51
+[tn] 0s launches=1 undecoded=0
+   K tn:gemm: ampere_sgemm_128x64_tn  nparams=1 bytes=176
+   S tn:gemm api_verbatim=11/11 missing=[] extra=[] derived_words=2 scanned_words=44
+[splitk] 1s launches=2 undecoded=0
+   K splitk:gemm: ampere_sgemm_64x64_nn  nparams=1 bytes=176
+   K splitk:gemm: _ZN8cublasLt19splitKreduce_kernelILi32ELi16EifffLb0EfffLb1ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT7_PT6_PT3_PKS  nparams=19
+   S splitk:gemm api_verbatim=8/11 missing=['alpha', 'beta', 'ldc'] extra=[] derived_words=5 scanned_words=44
+   S splitk:gemm api_verbatim=6/11 missing=['A', 'B', 'k', 'lda', 'ldb'] extra=[] derived_words=1 scanned_words=51
+[fp16] 1s launches=1 undecoded=0
+   K fp16:gemm: _ZN7cutlass7Kernel2I51cutlass_75_tensorop_s1688gemm_f16_128x256_nn_align1EEvNT_6ParamsE  nparams=1 bytes=360
+   S fp16:gemm api_verbatim=10/11 missing=['ldc'] extra=[] derived_words=12 scanned_words=90
+distinct kernels across shapes: 6

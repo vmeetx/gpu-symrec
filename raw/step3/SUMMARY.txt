@@ -1,0 +1,10 @@
+lib /usr/local/cuda-12.6/targets/x86_64-linux/lib/libcublasLt.so.12.6.4.1 491106832B
+ELFs total=2993 sm_86=102 list_secs=3
+cubin libcublasLt.so.12.6.4.23.sm_86.cubin (tried 3): kernels=8 gemm_named=8
+picked kernel: _Z18sgemm_largek_lds64ILb1ELb1ELi5ELi5ELi4ELi4ELi4ELi34EEvPfPKfS2_iiiiiiS2_S2_ffiiPiS3_
+params: n=17 | Ordinal : 0x10 Offset : 0x58 Size : 0x8|Ordinal : 0xf Offset : 0x50 Size : 0x8|Ordinal : 0xe Offset : 0x4c Size : 0x4|
+CBANK_PARAM_SIZE: Value:	0x60
+sass_lines=901 uniq_c0_offsets=26 c0_insns=63
+debug sections: .debug_frame 
+symtab: 38 entries, FUNC=8; demangled sample: void sgemm_largek_lds64<true, true, 5, 5, 4, 4, 4, 34>(float*, float const*, float const*, int, int,
+strings>=8 in cubin: 144; nvdisasm lines=4242

@@ -1,0 +1,14 @@
+kernel sm90_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x128x32_warpgroupsize1x1x1_execute_segment_k_off_kernel__5x_cublas
+param offset=48 size=2304 B = 576 words, params=1
+  A      n=2   +232/8B +1216/8B
+  B      n=2   +240/8B +1280/8B
+  C      n=6   +664/8B +688/8B +1344/8B +1408/8B +1792/8B +1856/8B
+  m      n=2   +16 +1108
+  n      n=1   +20
+  k      n=1   +24
+  lda    n=2   +776/8B +824/8B
+  ldb    n=2   +784/8B +848/8B
+  ldc    n=4   +792/8B +800/8B +872/8B +896/8B
+  alpha  n=1   +208
+  beta   n=1   +1088
+COUNTS {'canary': 42, 'zero': 320, 'other': 214} total 576 | multiples inside other: 2 [(600, 'lda*128'), (624, 'ldb*128')]

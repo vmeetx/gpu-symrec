@@ -1,0 +1,9 @@
+ELFs=2993 sm_90=257 sm_90a=1394
+sm90_xmma_gemm kernels in cubin: 78
+cubin libcublasLt.so.12.6.4.1478.sm_90a.cubin (tried 180): kernels=79 xmma=79
+kernel: sm90_xmma_gemm_e4m3e5m2e4m3_e4m3e5m2f32_f32_tn_n_tilesize128x128x128_warpgroupsize1x1x1_bias_f16_execute_segment_k_off_kernel__5x_cublas
+demangled: sm90_xmma_gemm_e4m3e5m2e4m3_e4m3e5m2f32_f32_tn_n_tilesize128x128x128_warpgroupsize1x1x1_bias_f16_execute_segment_k_off_kernel__5x_cublas
+nparams=1 | Ordinal : 0x0 Offset : 0x30 Size : 0x900|
+CBANK_PARAM_SIZE: Value:	0x930
+sass_lines=9717 uniq_c0=73 c0_insns=189
+debug: .debug_frame 
