@@ -1,0 +1,6 @@
+## base:gemm: ampere_sgemm_128x64_nn  nparams=1 bytes=176
+  p0 off=0 size=176 val=00008005050000000000200605000000... -> +0:A, +8:B, +16:C, +24:lda*4 [derived] (as 64-bit), +32:ldb*64 [derived] (as 64-bit), +40:lda*16 [derived] (as 64-bit), +88:lda, +92:ldb, +96:ldc, +100:ldc, +104:m, +108:n, +112:k (as 64-bit), +128:k, +152:alpha, +156:beta, +168:C
+  SCORE base:gemm api_verbatim=11/11 missing=[] extra=[] derived_words=3 scanned_words=44
+## base:lt: ampere_sgemm_128x64_nn  nparams=1 bytes=176
+  p0 off=0 size=176 val=00008005050000000000200605000000... -> +0:A, +8:B, +16:D, +24:lda*4 [derived] (as 64-bit), +32:ldb*64 [derived] (as 64-bit), +40:lda*16 [derived] (as 64-bit), +88:lda, +92:ldb, +96:ldc, +100:ldc, +104:m, +108:n, +112:k (as 64-bit), +120:workspace, +128:k, +152:alpha, +156:beta, +168:C
+  SCORE base:lt api_verbatim=11/11 missing=[] extra=['D', 'workspace'] derived_words=3 scanned_words=44

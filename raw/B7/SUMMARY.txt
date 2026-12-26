@@ -1,0 +1,22 @@
+gt leaves=51  last=0x160 ptr_scatter_D_indices
+UNFITTED: swap_rule_consistent=23/23  padding_hits=0
++248  alpha                              output_op.alpha                                              OK
++252  beta                               output_op.beta                                               OK
++280  B                                  ptr_A                                                        OK
++288  A                                  ptr_B                                                        OK
++304  C                                  ptr_D                                                        OK
+fp16:   SCORE fp16:gemm api_verbatim=10/11 missing=['ldc'] extra=[] derived_words=12 scanned_wor
+fp16b:   SCORE fp16b:gemm api_verbatim=10/11 missing=['ldc'] extra=[] derived_words=12 scanned_wo
+fp16c:   SCORE fp16c:gemm api_verbatim=10/11 missing=['ldc'] extra=[] derived_words=12 scanned_wo
+kernels across shapes: 1  sizes: [360, 360, 360]
+COUNTS canary=37  constant=13  derived=16  zero=24  total=90
+  +12   derived  grid_tiled_shape.idx.[0]                         ['0x6', '0x6', '0x5']
+  +16   derived  grid_tiled_shape.idx.[1]                         ['0xa', '0xa', '0x9']
+  +20   derived  grid_tiled_shape.idx.[2]                         ['0x2', '0x2', '0x4']
+  +24   constant swizzle_log_tile                                 ['0x3', '0x3', '0x3']
+  +32   derived  batch_count                                      ['0x2', '0x2', '0x4']
+  +36   derived  gemm_k_size                                      ['0x2f0', '0x300', '0x140']
+  +48   derived  semaphore                                        ['0x9400400', '0x9a00400', '0x8e00400']
+  +52   constant semaphore                                        ['0x5', '0x5', '0x5']
+  +72   derived  params_A.params_.params_.inc_next_               ['0xfffee4f0', '0xfffeddd0', '0xffff0fb0']
+  +76   constant params_A.params_.params_.inc_next_               ['0xffffffff', '0xffffffff', '0xffffffff']

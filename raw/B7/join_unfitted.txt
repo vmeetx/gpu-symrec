@@ -1,0 +1,24 @@
++0    n                                  problem_size.idx.[0]                                         OK
++4    m                                  problem_size.idx.[1]                                         OK
++8    k                                  problem_size.idx.[2]                                         OK
++56   ldb (as 64-bit)                    params_A.params_.params_.stride_                             OK
++64   ldb*16 [derived] (as 64-bit)       params_A.params_.params_.inc_strided_                        OK
++88   lda (as 64-bit)                    params_B.params_.params_.stride_                             OK
++96   lda*8 [derived] (as 64-bit)        params_B.params_.params_.inc_strided_                        OK
++104  lda*64 [derived] (as 64-bit)       params_B.params_.params_.inc_next_                           OK
++112  lda*64 [derived] (as 64-bit)       params_B.params_.params_.inc_advance_                        OK
++120  ldc*4 [derived] (as 64-bit)        params_C.stride                                              OK
++128  ldc*4 [derived] (as 64-bit)        params_C.increment_row                                       OK
++152  ldc*32 [derived] (as 64-bit)       params_C.advance_row                                         OK
++176  ldc*128 [derived] (as 64-bit)      params_C.advance_tile                                        OK
++184  ldc*4 [derived] (as 64-bit)        params_D.stride                                              OK
++192  ldc*4 [derived] (as 64-bit)        params_D.increment_row                                       OK
++216  ldc*32 [derived] (as 64-bit)       params_D.advance_row                                         OK
++240  ldc*128 [derived] (as 64-bit)      params_D.advance_tile                                        OK
++248  alpha                              output_op.alpha                                              OK
++252  beta                               output_op.beta                                               OK
++280  B                                  ptr_A                                                        OK
++288  A                                  ptr_B                                                        OK
++296  C                                  ptr_C                                                        OK
++304  C                                  ptr_D                                                        OK
+swap_rule_consistent=23/23  padding_hits=0

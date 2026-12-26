@@ -1,0 +1,14 @@
+CUTLASS=cutlass (53cf432)
+LinearCombination                    Params=40 B
+LinearCombination/NoBetaScaling      Params=40 B
+LinearCombination/OnlyAlphaScaling   Params=40 B
+LinearCombination/Nothing            Params=40 B
+LinearCombinationClamp               Params=24 B
+LinearCombinationRelu                Params=32 B
+LinearCombinationGELU                Params=24 B
+LinearCombinationSigmoid             Params=24 B
+LinearCombinationSilu                Params=24 B
+LinearCombinationHardSwish           Params=24 B
+LinearCombinationRelu0               Params=24 B
+candidate: cutlass::epilogue::thread::LinearCombinationRelu<float,1,float,float> -> -G build
+-G Params=0x168 (360 B)
